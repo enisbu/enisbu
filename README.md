@@ -2,6 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
   <img alt="Building with AI agents. AI Engineer, Bremen" src="banner.png">
 </picture>
+<br><br>
 
 I build with AI agents and write down what holds up in practice.
 
